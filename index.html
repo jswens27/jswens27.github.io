@@ -1,20 +1,28 @@
-
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jarvis</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#080e18">
 <style>
-body { background:#0a0f1a; color:#9ce6e6; font-family:Arial, sans-serif; text-align:center; padding-top:80px; }
-h1 { letter-spacing:6px; font-size:42px; }
-a.btn { display:inline-block; margin-top:40px; padding:22px 44px; font-size:24px; color:#0a0f1a; background:#9ce6e6; border-radius:50px; text-decoration:none; font-weight:bold; box-shadow:0 0 30px #2792dc; }
-a.btn:hover { background:#ffffff; }
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+       background:#080e18;color:#78e6ff;font-family:system-ui,sans-serif;text-align:center;padding:16px;box-sizing:border-box}
+  h1{letter-spacing:.3em;margin:0 0 8px}
+  p{color:#9fc9d8;margin:0 0 32px}
+  a{display:inline-block;padding:18px 36px;border:2px solid #00c8ff;border-radius:40px;color:#080e18;
+    background:#00c8ff;font-size:1.2rem;font-weight:700;text-decoration:none}
 </style>
 </head>
 <body>
 <h1>J.A.R.V.I.S.</h1>
 <p>At your service, sir.</p>
-<a class="btn" href="https://www.google.com/url?q=https://elevenlabs.io/app/talk-to?agent_id%3Dagent_6601m555v97rf5nrt8wkev0gdcnk&source=gmail&ust=1792981178534000&sa=E">Talk to Jarvis</a>
+<a href="https://elevenlabs.io/app/talk-to?agent_id=agent_6601m555v97rf5nrt8wkev0gdcnk">Talk to Jarvis</a>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
 </body>
 </html>
